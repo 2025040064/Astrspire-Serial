@@ -1,0 +1,13 @@
+ORSSerialPort 2.1.0 — Andrew R. Madsen and contributors, MIT license.
+See ORSSerialPort-LICENSE.txt and Vendor/ORSSerialPort/UPSTREAM.md.
+
+ESP reset sequences — timings and transitions adapted from esp-pylib:
+https://github.com/espressif/esp-pylib/blob/master/esp_pylib/serial_reset.py
+Copyright 2026 Espressif Systems (Shanghai) CO LTD
+Licensed under Apache License, Version 2.0. See ESPReset-LICENSE.txt.
+The Astrspire implementation uses Swift asynchronous tasks, connection-scoped
+cancellation and the local ORSSerialPort atomic DTR/RTS interface.
+Sparkle 2.10.1 — Sparkle Project contributors, permissive licenses.
+https://github.com/sparkle-project/Sparkle/releases/tag/2.10.1
+See Sparkle-LICENSE.txt for Sparkle and its bundled third-party notices.
+
