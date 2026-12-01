@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Astrspire Serial</title>
+        <item>
+            <title>1.4.0</title>
+            <pubDate>Tue, 01 Dec 2026 23:14:43 +0800</pubDate>
+            <link>https://github.com/2025040064/Astrspire-Serial</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>1.4 Beta 2</h2><p>新增应用内更新、签名校验和更新设置。保留四套主题、手动记录、HEX 发送及便携预设。</p><p>此版本未经过 Apple 公证。安装重启前请结束或保存当前工作。</p>]]></description>
+            <enclosure url="https://github.com/2025040064/Astrspire-Serial/releases/download/v1.4.0-beta.2/Astrspire-Serial-1.4-beta2-arm64.zip" length="4277842" type="application/octet-stream" sparkle:edSignature="xDWjA7HZalQampGE8g1FmrmKo6VCXMUVOGRz+azKHrj7wt7sYkf/0IFJReAOiNCcK1SBdoVP5D0Yc6fdLg/LBg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: BpA7psz3h8ZwG6Eb7K6VtRIsDgcfK6n5ePxlzFmDbIFAUroF7C2q8yQZoBDViE0APUxdYfq2FUtTFwR8xdu+BA==
+length: 1520
+-->
